@@ -1,5 +1,6 @@
 # Experiment 1: Exploratory Data Analysis (EDA) on IPL Dataset
-
+### NAME : SARFARAZ I
+### REGISTER NUMBER : 212225230252
 ## Aim
 
 To perform Exploratory Data Analysis (EDA) on the IPL matches dataset and answer the 15 questions using Pandas in Google Colab.
